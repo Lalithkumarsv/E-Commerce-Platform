@@ -1,0 +1,41 @@
+[{
+  "_id": {
+    "$oid": "6290917869d0c10c0ceb3ce4"
+  },
+  "name": "SV Lalithkumar",
+  "email": "lalithsv007@.com",
+  "password": "12345",
+  "selectedOption": "male",
+  "phone": 9677524310,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "5e688530cdaadf27861a350f"
+  },
+  "name": "ashok",
+  "email": "ashokask186@gmail.com",
+  "password": "$2a$10$PGmo4ct.z2s0i3x.i0/O..mMxumu9WHS7LAwyaoHRLXGP4yXcfIVa",
+  "selectedOption": "male",
+  "phone": 8072491610,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "5e6b362edc1a1e2f767bc9db"
+  },
+  "name": "dharun",
+  "email": "dharun@gmail.com",
+  "password": "$2a$10$ZtUqvyYQWd685cdRl6qU3.PB1v0zN0tTFNWvLH0S4taEUsM2nLVxG",
+  "selectedOption": "male",
+  "phone": 8075498760,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "5e7b79163fc3e50e10139944"
+  },
+  "name": "vicky",
+  "email": "vicky@gmail.com",
+  "password": "$2a$10$VT.OZ9smE84T32bQtXgR0Owrf/cZK8fqN5gyC0sXAizS3VosRhDBC",
+  "selectedOption": "male",
+  "phone": 8608302508,
+  "__v": 0
+}]
